@@ -119,8 +119,8 @@ We benchmarked a sample instruction sequence with dependencies (`RAW`) to compar
 
 | Name | Role |
 | :--- | :--- |
-| **Seif Eldin Mohamed** | Lead Developer & Architecture & Implementation |
-| **Mohamed Essam** | Implementation Logic |
+  **Mohamed Essam** | Implementation Logic & Code |
+| **Seif Eldin Mohamed** | Architecture & Implementation |
 | **Mohamed Medhat** | Research & Testing |
 | **Saeed Waleed** | Data Analysis |
 
@@ -129,6 +129,6 @@ We benchmarked a sample instruction sequence with dependencies (`RAW`) to compar
 
 ---
 <p align="center">
-  Made with ❤️ by Zagazig University Students | HPC Course 2025
+  HPC Course 2025 "CS400"
 </p>
 
